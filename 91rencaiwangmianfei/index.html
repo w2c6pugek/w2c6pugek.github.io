@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91人才网免费看_职场招聘信息免费查看_求职找工作平台</title>
+<meta name="description" content="91人才网免费看，汇聚海量招聘与求职信息，覆盖互联网、制造、服务等行业。免费查看职位详情、薪资范围与企业资讯，为求职者提供清晰可信的职场参考。">
+<meta name="keywords" content="91人才网免费看,招聘信息,求职找工作,职场资讯,免费查看职位">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="91人才网免费看_职场招聘信息免费查看_求职找工作平台">
+<meta property="og:description" content="91人才网免费看，免费查看职位信息、薪资参考与职场资讯，助力求职者高效找到合适岗位。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f86b8;
+  --brand-light:#e8f3fa;
+  --accent:#f0862f;
+  --accent-light:#fdf0e3;
+  --ink:#1c2b36;
+  --ink-2:#3d4f5c;
+  --muted:#6b7c88;
+  --line:#dbe6ee;
+  --bg:#f6fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,72,104,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+button{font-family:inherit;cursor:pointer}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:2px}
+.nav-links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:8px 12px;border-radius:8px;font-size:.92rem;color:var(--ink-2);
+  font-weight:500;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:7px 11px;font-size:1.05rem;color:var(--brand);
+}
+.search-mini{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.search-mini input{border:0;padding:8px 11px;font-size:.86rem;width:150px;color:var(--ink);background:transparent}
+.search-mini input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--brand-light)}
+.search-mini button{border:0;background:var(--brand);color:#fff;padding:8px 13px;font-size:.86rem}
+.search-mini button:hover{background:var(--brand-2)}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#174a6d 0%,#1f5f8b 48%,#2f86b8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 15%,rgba(240,134,47,.28),transparent 45%),
+             radial-gradient(circle at 10% 90%,rgba(255,255,255,.12),transparent 40%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;gap:32px;
+  grid-template-columns:1.1fr .9fr;align-items:center;
+  padding:clamp(38px,6vw,76px) 0;
+}
+.hero h1{font-size:clamp(1.6rem,3.3vw,2.5rem);line-height:1.32;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffcf9c}
+.hero p.lead{margin-top:16px;font-size:clamp(.95rem,1.4vw,1.06rem);color:#dcebf5;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:10px;
+  padding:11px 22px;font-size:.95rem;font-weight:600;border:1px solid transparent;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(240,134,47,.35)}
+.btn-primary:hover{background:#e0771d;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#ffcf9c;font-weight:800;line-height:1.2}
+.stat span{font-size:.8rem;color:#c6ddec;letter-spacing:1px}
+.hero-card{
+  background:rgba(255,255,255,.97);color:var(--ink);border-radius:18px;
+  padding:22px;box-shadow:0 18px 46px rgba(9,40,62,.35);
+}
+.hero-card h2{font-size:1rem;color:var(--brand);margin-bottom:6px}
+.hero-card .sub{font-size:.78rem;color:var(--muted);margin-bottom:14px}
+.quick-tags{display:flex;flex-wrap:wrap;gap:8px}
+.quick-tags button{
+  border:1px solid var(--line);background:var(--brand-light);color:var(--brand);
+  border-radius:999px;padding:6px 13px;font-size:.82rem;transition:.2s;
+}
+.quick-tags button:hover,.quick-tags button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.hero-card ul{list-style:none;margin-top:16px;border-top:1px dashed var(--line);padding-top:12px}
+.hero-card li{display:flex;justify-content:space-between;gap:10px;font-size:.85rem;padding:6px 0;color:var(--ink-2)}
+.hero-card li b{color:var(--accent);font-weight:700}
+/* ---------- sections ---------- */
+section{padding:clamp(46px,6vw,76px) 0}
+.sec-head{max-width:46em;margin-bottom:34px}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.74rem;letter-spacing:3px;color:var(--accent);
+  font-weight:700;margin-bottom:8px;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;color:var(--ink)}
+.sec-head p{margin-top:12px;color:var(--muted);font-size:.96rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid-3{display:grid;gap:22px;grid-template-columns:repeat(3,1fr)}
+.grid-2{display:grid;gap:26px;grid-template-columns:1fr 1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(24,72,104,.13);border-color:#bfd8e7}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.2rem;font-weight:800;margin-bottom:14px;
+}
+.card h3{font-size:1.06rem;margin-bottom:8px;color:var(--ink)}
+.card p{font-size:.9rem;color:var(--ink-2)}
+.card .meta{margin-top:14px;font-size:.78rem;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
+/* ---------- filter list ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;align-items:center}
+.filter-bar .label{font-size:.84rem;color:var(--muted);margin-right:4px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;
+  font-size:.84rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.job-list{display:grid;gap:16px}
+.job{
+  display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;transition:.22s;
+}
+.job:hover{border-color:#b6d4e6;box-shadow:var(--shadow);transform:translateY(-2px)}
+.job h3{font-size:1.02rem;margin-bottom:4px}
+.job h3 span{font-size:.76rem;font-weight:500;color:#fff;background:var(--brand-2);border-radius:5px;padding:2px 7px;margin-left:8px;vertical-align:middle}
+.job p{font-size:.86rem;color:var(--muted)}
+.job .tags{margin-top:8px;display:flex;flex-wrap:wrap;gap:7px}
+.job .tags i{font-style:normal;font-size:.75rem;background:var(--brand-light);color:var(--brand);border-radius:6px;padding:3px 9px}
+.job .pay{text-align:right;font-weight:800;color:var(--accent);font-size:1.02rem;white-space:nowrap}
+.job .pay small{display:block;font-weight:500;color:var(--muted);font-size:.74rem;margin-top:4px}
+.empty-tip{display:none;text-align:center;color:var(--muted);font-size:.9rem;padding:26px;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+/* ---------- articles ---------- */
+.article-card{display:grid;grid-template-columns:150px 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.22s}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#bfd8e7}
+.article-card img{width:100%;height:100%;min-height:130px;object-fit:cover}
+.article-card .txt{padding:16px 18px 16px 0}
+.article-card h3{font-size:1rem;margin-bottom:6px}
+.article-card p{font-size:.86rem;color:var(--ink-2)}
+.article-card .meta{margin-top:10px;font-size:.76rem;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+/* ---------- interaction actions ---------- */
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.act-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--ink-2);transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-light)}
+.act-btn.liked{background:var(--accent-light);color:#c96a17;border-color:#f3c69a}
+.act-btn.saved{background:var(--brand-light);color:var(--brand);border-color:#a9cee3}
+.act-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* ---------- faq ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:17px 20px;
+  font-size:.96rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:18px}
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(115deg,#1f5f8b,#2f86b8 70%,#3f9ccd);
+  border-radius:20px;color:#fff;padding:clamp(28px,4vw,46px);
+  display:grid;grid-template-columns:1.4fr auto;gap:24px;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin-bottom:10px}
+.cta-band p{color:#d8ecf7;font-size:.92rem;max-width:38em}
+/* ---------- footer ---------- */
+.site-footer{background:#153a53;color:#b9d0df;padding:clamp(38px,5vw,60px) 0 22px;font-size:.87rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:12px}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:8px}
+.site-footer a{color:#b9d0df}
+.site-footer a:hover{color:#ffcf9c}
+.site-footer .brandline{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:10px}
+.site-footer .brandline span{color:#ffcf9c}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:30px;padding-top:16px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.78rem;color:#8dabbd;
+}
+/* ---------- toast & modal ---------- */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#174a6d;color:#fff;padding:11px 22px;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,34,50,.5);display:none;place-items:center;
+  z-index:150;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{color:var(--brand);margin-bottom:10px;font-size:1.1rem}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin-bottom:18px}
+.modal-box .close-row{display:flex;justify-content:flex-end;gap:10px}
+.btn-sm{border:0;border-radius:9px;padding:9px 18px;font-size:.86rem;font-weight:600}
+.btn-sm.solid{background:var(--brand);color:#fff}
+.btn-sm.solid:hover{background:var(--brand-2)}
+.btn-sm.plain{background:#eef3f7;color:var(--ink-2)}
+.btn-sm.plain:hover{background:#dfe9f0}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:none;place-items:center;
+  box-shadow:0 8px 22px rgba(24,72,104,.35);z-index:120;
+}
+#backTop.show{display:grid}
+#backTop:hover{background:var(--accent)}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 16px 16px;
+    flex-direction:column;gap:2px;box-shadow:0 14px 24px rgba(24,72,104,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 10px}
+  .search-mini{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr}
+  .job .pay{text-align:left}
+  .article-card{grid-template-columns:1fr}
+  .article-card img{min-height:150px;max-height:190px}
+  .article-card .txt{padding:0 18px 18px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-stats{gap:18px}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <div class="logo">91人才网免费看<small>免费查看 · 求职参考</small></div>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#explore">平台解读</a>
+      <a href="#jobs">职位速览</a>
+      <a href="#guides">求职指南</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <form class="search-mini" role="search" onsubmit="return false" aria-label="站内搜索">
+      <input type="search" id="searchMini" placeholder="搜索职位或资讯" aria-label="搜索职位关键词">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">91人才网免费看：让每一次<em>求职</em>都先看清岗位与企业</h1>
+        <p class="lead">打开页面即可浏览招聘信息、薪资区间、岗位职责与面试提示，不设查看门槛。我们整理来自多个行业的公开职场信息，帮助求职者在投递之前把关键细节看明白，再做选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">开始浏览职位</a>
+          <a class="btn btn-ghost" href="#explore">了解平台解读</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>120,000+</b><span>在架职位信息</span></div>
+          <div class="stat"><b>38,000+</b><span>合作企业数量</span></div>
+          <div class="stat"><b>210</b><span>覆盖城市</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="热门岗位分类">
+        <h2>热招方向速览</h2>
+        <p class="sub">选择方向，下方职位区将同步筛选</p>
+        <div class="quick-tags" id="quickTags">
+          <button type="button" data-tag="互联网">互联网</button>
+          <button type="button" data-tag="智能制造">智能制造</button>
+          <button type="button" data-tag="市场运营">市场运营</button>
+          <button type="button" data-tag="财务人事">财务人事</button>
+          <button type="button" data-tag="跨境贸易">跨境贸易</button>
+        </div>
+        <ul>
+          <li><span>产品经理</span><b>18k-30k</b></li>
+          <li><span>数据分析师</span><b>14k-24k</b></li>
+          <li><span>运维工程师</span><b>12k-20k</b></li>
+          <li><span>新媒体运营</span><b>9k-16k</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- EXPLORE -->
+  <section id="explore" aria-labelledby="explore-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Platform</span>
+        <h2 id="explore-title">91人才网免费看，到底“看”的是什么</h2>
+        <p>“免费看”不是一句口号，而是把求职过程中最容易被模糊处理的信息摊开来讲清楚。以下四个维度，是我们整理与呈现职位信息时的基本主张。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">职</div>
+          <h3>职位信息完整呈现</h3>
+          <p>岗位名称、所属部门、汇报关系、工作地点、是否出差、薪资结构中固定与浮动部分，都会在职位详情中逐项说明，避免只有一句“面议”的模糊描述。</p>
+          <div class="meta"><span>信息结构</span><span>透明度</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">企</div>
+          <h3>企业背景可先行了解</h3>
+          <p>企业规模、成立年限、主营方向、融资阶段与办公环境描述，帮助求职者在投递前先建立基本认知，减少无效沟通带来的时间成本。</p>
+          <div class="meta"><span>企业信息</span><span>背景核查</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">薪</div>
+          <h3>薪资区间有参照</h3>
+          <p>同一岗位在不同城市、不同规模企业中的薪资区间存在差异。平台以区间加说明的方式呈现，让求职者对自身定位有更接近实际的判断。</p>
+          <div class="meta"><span>薪资参考</span><span>城市差异</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">面</div>
+          <h3>面试流程提前知晓</h3>
+          <p>几轮面试、是否有笔试或作品评审、是否需要现场测试，均提前标注。求职者可以据此安排时间，也更容易在面试中把握重点。</p>
+          <div class="meta"><span>面试提示</span><span>流程透明</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">城</div>
+          <h3>城市与通勤一并考虑</h3>
+          <p>岗位所在商圈、地铁线路、是否提供班车与住宿，都是实际生活质量的一部分。把这些信息放在显眼位置，能帮助求职者少走弯路。</p>
+          <div class="meta"><span>通勤参考</span><span>生活成本</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">评</div>
+          <h3>求职者点评可参考</h3>
+          <p>来自公开渠道的面试体验与在职感受，经过整理后以客观表述呈现，供求职者交叉参考。任何单一评价都不代表全部，我们鼓励多方比对。</p>
+          <div class="meta"><span>职场口碑</span><span>交叉参考</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOBS -->
+  <section id="jobs" class="alt-bg" aria-labelledby="jobs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Open Positions</span>
+        <h2 id="jobs-title">近期职位速览，筛选后直接查看详情</h2>
+        <p>下列职位信息按方向与城市整理，点击分类标签可即时筛选。所有内容均可免费查看，便于你在投递前完成初步判断。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="职位分类筛选">
+        <span class="label">方向：</span>
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="互联网">互联网</button>
+        <button class="chip" type="button" data-filter="智能制造">智能制造</button>
+        <button class="chip" type="button" data-filter="市场运营">市场运营</button>
+        <button class="chip" type="button" data-filter="财务人事">财务人事</button>
+        <button class="chip" type="button" data-filter="跨境贸易">跨境贸易</button>
+      </div>
+      <div class="job-list" id="jobList">
+        <article class="job" data-cat="互联网">
+          <div>
+            <h3>高级产品经理<span>急招</span></h3>
+            <p>杭州 · 滨江区 · 5-8年经验 · 本科及以上</p>
+            <div class="tags"><i>产品规划</i><i>用户研究</i><i>双休</i><i>五险一金</i></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♡ 点赞 <span class="like-num">128</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn" type="button" onclick="openModal('产品经理','该岗位负责核心产品线需求梳理与路线规划，面试共三轮：业务面、交叉面、HR面，建议提前准备一份完整的项目复盘材料。')">查看详情</button>
+            </div>
+          </div>
+          <div class="pay">20k-32k<small>13薪 · 绩效另计</small></div>
+        </article>
+        <article class="job" data-cat="互联网">
+          <div>
+            <h3>数据分析师</h3>
+            <p>深圳 · 南山区 · 3-5年经验 · 本科及以上</p>
+            <div class="tags"><i>SQL</i><i>指标体系</i><i>数据看板</i><i>弹性打卡</i></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♡ 点赞 <span class="like-num">96</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn" type="button" onclick="openModal('数据分析师','主要负责业务指标体系搭建与专题分析，笔试环节包含案例数据题，建议熟悉常用窗口函数与漏斗分析方法。')">查看详情</button>
+            </div>
+          </div>
+          <div class="pay">15k-25k<small>季度奖金 · 餐补</small></div>
+        </article>
+        <article class="job" data-cat="智能制造">
+          <div>
+            <h3>自动化设备工程师</h3>
+            <p>苏州 · 工业园区 · 4-7年经验 · 大专及以上</p>
+            <div class="tags"><i>PLC</i><i>产线调试</i><i>包住</i><i>加班补贴</i></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♡ 点赞 <span class="like-num">74</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn" type="button" onclick="openModal('自动化设备工程师','岗位涉及产线设备调试与故障排查，面试包含现场设备识图环节，有夜班轮值安排，补贴标准在职位详情中明示。')">查看详情</button>
+            </div>
+          </div>
+          <div class="pay">13k-19k<small>包住 · 项目奖</small></div>
+        </article>
+        <article class="job" data-cat="市场运营">
+          <div>
+            <h3>新媒体运营主管</h3>
+            <p>成都 · 高新区 · 3-5年经验 · 本科及以上</p>
+            <div class="tags"><i>内容策划</i><i>账号矩阵</i><i>带团队</i><i>大小周</i></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♡ 点赞 <span class="like-num">152</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn" type="button" onclick="openModal('新媒体运营主管','需要提交过往账号案例，面试含内容方案现场演练，团队规模约六人，负责多平台内容发布节奏与数据复盘。')">查看详情</button>
+            </div>
+          </div>
+          <div class="pay">11k-18k<small>内容奖金 · 交通补</small></div>
+        </article>
+        <article class="job" data-cat="财务人事">
+          <div>
+            <h3>财务分析专员</h3>
+            <p>上海 · 徐汇区 · 2-4年经验 · 本科及以上</p>
+            <div class="tags"><i>预算管理</i><i>经营分析</i><i>双休</i><i>年终奖</i></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♡ 点赞 <span class="like-num">61</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn" type="button" onclick="openModal('财务分析专员','主要支持年度预算编制与月度经营分析，面试需现场完成一份简化的费用分析表，建议熟悉制造业或零售业成本结构。')">查看详情</button>
+            </div>
+          </div>
+          <div class="pay">12k-17k<small>年终奖 · 补充医疗</small></div>
+        </article>
+        <article class="job" data-cat="跨境贸易">
+          <div>
+            <h3>跨境电商运营</h3>
+            <p>广州 · 天河区 · 2-4年经验 · 大专及以上</p>
+            <div class="tags"><i>亚马逊</i><i>选品</i><i>英语可用</i><i>绩效提成</i></div>
+            <div class="actions">
+              <button class="act-btn like-btn" type="button">♡ 点赞 <span class="like-num">183</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn" type="button" onclick="openModal('跨境电商运营','负责店铺日常运营与选品分析，面试会问到广告投放结构与库存周转逻辑，提成规则在岗位说明中逐条列明。')">查看详情</button>
+            </div>
+          </div>
+          <div class="pay">10k-20k<small>提成 · 大小周</small></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类暂无匹配职位，试试切换到“全部”查看。</p>
+    </div>
+  </section>
+
+  <!-- GUIDES -->
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Job Guides</span>
+        <h2 id="guides-title">求职指南：把信息看清，再决定投递</h2>
+        <p>从简历到面试，从薪资谈判到入职准备，求职是一条完整的链路。以下内容围绕真实场景展开，供你在使用91人才网免费看的过程中随时回看。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>简历的第一步：让岗位与经历对齐</h3>
+          <p>很多简历的问题不是写得少，而是重点偏移。投递前建议把职位描述拆成三块：必备技能、加分项、日常工作场景，然后逐条对应自己的经历，删去与岗位无关的细节。一页简历足以说明问题，关键是用可验证的成果替代形容词。</p>
+          <p>例如运营岗位可以写清负责的渠道、内容数量、数据变化区间；技术岗位则说明系统规模、你负责的模块与最终效果。描述越具体，筛选者的判断成本越低。</p>
+        </article>
+        <article class="card">
+          <h3>面试前的功课：三件事必须清楚</h3>
+          <p>第一，企业主营业务与近期动向；第二，岗位在团队中的位置与汇报关系；第三，面试流程和考察重点。这三件事在职位详情页大多能找到线索，提前记录疑问，面试时反问环节会更有质量。</p>
+          <p>现场面试还建议确认工作地点、出差频率与试用期安排，这些内容看似细碎，却直接影响入职后的体验。把问题问在前面，是一种成熟的沟通方式。</p>
+        </article>
+        <article class="card">
+          <h3>薪资沟通：用区间表达，用结构确认</h3>
+          <p>谈薪时给出区间比报出单一数字更稳妥，同时说明区间依据，例如当前薪资水平、岗位职责范围与可带来的价值。确认offer时，建议逐项核对固定薪资、绩效比例、发放节奏、补贴与假期安排。</p>
+          <p>对于提成类岗位，更要问清计算口径与结算周期。清晰的书面说明，比口头承诺更值得依赖。</p>
+        </article>
+        <article class="card">
+          <h3>跨城求职：先算清生活账</h3>
+          <p>城市选择不只看薪资数字。房租、通勤时间、社保缴纳基数、生活节奏都会影响实际感受。建议把月收入减去固定支出后的可支配部分作为比较基准，再看岗位成长空间。</p>
+          <p>部分企业提供住宿或班车，这类信息在职位标签中会明确标出，利用好这些提示，可以减少异地求职的试错成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" class="alt-bg" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insight-title">行业观察：岗位需求正在发生哪些变化</h2>
+        <p>从近期职位发布的结构看，需求侧的变化比想象中更具体。以下观察基于公开岗位信息整理，供求职者调整准备方向。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>复合能力更受青睐</h3>
+          <p>单一技能岗位仍在，但增长更明显的是“技术加业务”的复合岗位。例如数据分析不只要求工具熟练，还要求理解业务指标；运营岗位则普遍要求具备基础数据处理能力。</p>
+        </article>
+        <article class="card">
+          <h3>制造与数字岗位同步扩张</h3>
+          <p>智能制造相关岗位在长三角与珠三角保持稳定需求，设备调试、工艺工程、质量体系等方向招聘节奏平稳；同时，企业数字化改造带来新的系统实施与数据治理岗位。</p>
+        </article>
+        <article class="card">
+          <h3>灵活用工与稳定岗位并行</h3>
+          <p>项目制与短期协作岗位数量增加，适合希望快速积累经验的人；与此同时，长期稳定岗位在财务、人事、供应链等职能方向仍占主流，求职者可结合自身阶段选择。</p>
+        </article>
+        <article class="card">
+          <h3>面试更关注真实项目</h3>
+          <p>越来越多企业把面试重点放在实际项目复盘上，要求说明背景、你的动作与结果。准备时建议用结构化方式讲述，避免只描述团队成果而忽略个人贡献。</p>
+        </article>
+        <article class="card">
+          <h3>城市间薪资差距趋于平缓</h3>
+          <p>部分新一线城市在特定岗位上给出接近一线水平的薪资，同时生活成本更低。对求职者而言，比较不同城市时，把稳定性与成长路径纳入考虑会更全面。</p>
+        </article>
+        <article class="card">
+          <h3>信息透明成为选择依据</h3>
+          <p>求职者越来越重视岗位信息的完整度。面试流程、薪资结构、办公地点越清晰，沟通效率越高。这也是91人才网免费看持续强调信息呈现方式的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reading</span>
+        <h2 id="articles-title">延伸阅读：职场与招聘的日常话题</h2>
+        <p>求职之外，工作中的沟通、协作与成长同样值得关注。以下内容与岗位信息相互补充，帮助你把视角放得更长远。</p>
+      </div>
+      <div class="grid-2">
+        <a class="article-card" href="#articles">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="团队成员围坐讨论招聘岗位需求与求职规划" loading="lazy">
+          <div class="txt">
+            <h3>入职第一个月，怎样快速进入状态</h3>
+            <p>先理清协作关系与信息渠道，再逐步接手具体任务。主动确认目标与评价标准，比埋头做事更容易获得正向反馈。</p>
+            <div class="meta"><span>职场成长</span><span>2026-11-18</span></div>
+          </div>
+        </a>
+        <a class="article-card" href="#articles">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="求职者在桌面上整理简历与招聘信息笔记" loading="lazy">
+          <div class="txt">
+            <h3>换工作时，如何安排面试节奏</h3>
+            <p>集中投递、分批面试，留出复盘时间。把最想去的企业安排在状态最好的时段，能显著提升沟通质量。</p>
+            <div class="meta"><span>求职方法</span><span>2026-11-26</span></div>
+          </div>
+        </a>
+        <a class="article-card" href="#articles">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=70" alt="开放式办公区场景展示企业工作环境与团队氛围" loading="lazy">
+          <div class="txt">
+            <h3>看企业信息时，值得留意的几个细节</h3>
+            <p>团队规模变化、岗位发布频率、职责描述的清晰度，都能侧面反映企业的用人状态，值得多看一眼。</p>
+            <div class="meta"><span>企业观察</span><span>2026-12-01</span></div>
+          </div>
+        </a>
+        <a class="article-card" href="#articles">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70" alt="两位职场人士握手交流求职面试后的沟通场景" loading="lazy">
+          <div class="txt">
+            <h3>面试后的跟进，分寸怎么把握</h3>
+            <p>表达感谢与确认进度即可，不必反复追问。清晰的沟通节奏，往往比频繁联系更能留下好印象。</p>
+            <div class="meta"><span>面试沟通</span><span>2026-12-02</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于查看职位、筛选信息与投递准备，这里汇总了求职者最常提出的问题，点击即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91人才网免费看需要注册吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览职位列表、查看岗位职责与薪资区间无需注册。若需要保存收藏或记录求职意向，建议完成简单注册，便于后续整理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">职位信息多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>职位信息按企业发布节奏持续更新，页面上的分类与标签会同步调整。若发现信息与实际不一致，可通过反馈入口告知我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一个岗位是否适合自己？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议从三个角度判断：职责是否与你的能力匹配、成长路径是否清晰、工作地点与节奏是否可接受。把疑问列出来，在沟通中逐一确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">薪资区间是真实的吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>薪资区间来自企业发布信息，并结合岗位层级与城市区间做基础校验。最终待遇以面试沟通与书面offer为准，建议逐项确认结构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以按城市或方向筛选职位吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页面职位区提供方向标签筛选，顶部搜索框支持按关键词过滤，输入岗位名称或城市即可快速定位。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">把岗位信息说清楚，是招聘双方共同的效率</h2>
+          <p>如果你是招聘方，欢迎提交完整的岗位说明；如果你是求职者，欢迎反馈你在查看信息时遇到的疑问。每一条具体的反馈，都会让下一次的选择更从容。</p>
+        </div>
+        <div class="hero-actions" style="margin:0">
+          <button class="btn btn-primary" type="button" id="submitBtn">提交岗位信息</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brandline">91人才网免费看<span>·</span>求职参考</div>
+        <p>以清晰、完整、可核对的方式呈现招聘与求职信息，帮助每一位求职者在投递之前看清岗位、看懂企业、看准方向。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#explore">平台解读</a></li>
+          <li><a href="#jobs">职位速览</a></li>
+          <li><a href="#guides">求职指南</a></li>
+          <li><a href="#insight">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门方向</h4>
+        <ul>
+          <li><a href="#jobs">互联网岗位</a></li>
+          <li><a href="#jobs">智能制造岗位</a></li>
+          <li><a href="#jobs">市场运营岗位</a></li>
+          <li><a href="#jobs">财务人事岗位</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">信息提交</a></li>
+          <li><a href="#join" id="copyLink">复制页面链接</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91人才网免费看 · 招聘信息免费查看与求职参考</span>
+      <span>页面信息仅供参考，具体以企业沟通与书面确认为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容加载中。</p>
+    <div class="close-row">
+      <button class="btn-sm plain" type="button" id="modalClose">关闭</button>
+      <button class="btn-sm solid" type="button" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 职位筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var jobs = document.querySelectorAll('#jobList .job');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var count = 0;
+    jobs.forEach(function(job){
+      var match = (cat === 'all' || job.getAttribute('data-cat') === cat);
+      job.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    emptyTip.style.display = count ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 快捷标签与职位筛选联动 */
+  var quickTags = document.querySelectorAll('#quickTags button');
+  quickTags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var tag = btn.getAttribute('data-tag');
+      quickTags.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      chips.forEach(function(c){
+        c.classList.toggle('active', c.getAttribute('data-filter') === tag);
+      });
+      applyFilter(tag);
+      document.getElementById('jobs').scrollIntoView({behavior:'smooth'});
+      showToast('已筛选：' + tag + ' 方向职位');
+    });
+  });
+
+  /* 搜索过滤 */
+  function doSearch(keyword){
+    keyword = (keyword || '').trim();
+    if(!keyword){ showToast('请输入岗位名称或城市关键词'); return; }
+    var count = 0;
+    jobs.forEach(function(job){
+      var text = job.textContent || '';
+      var match = text.indexOf(keyword) > -1;
+      job.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    emptyTip.style.display = count ? 'none' : 'block';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    if(count){
+      document.getElementById('jobs').scrollIntoView({behavior:'smooth'});
+      showToast('找到 ' + count + ' 个相关职位');
+    }else{
+      emptyTip.textContent = '没有找到与“' + keyword + '”匹配的职位，换个关键词试试。';
+      showToast('暂无匹配结果');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    doSearch(document.getElementById('searchMini').value);
+  });
+  document.getElementById('searchMini').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(this.value); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var val = parseInt(num.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = Math.max(0, val - 1);
+        btn.firstChild.textContent = '♡ 点赞 ';
+      }else{
+        btn.classList.add('liked');
+        num.textContent = val + 1;
+        btn.firstChild.textContent = '♥ 已赞 ';
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可稍后回看');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  window.openModal = function(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  };
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+
+  /* 岗位信息提交 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('提交岗位信息', '请准备岗位名称、所属方向、工作地点、薪资区间、职责说明与面试流程六项内容。信息越完整，求职者越容易做出准确判断。提交后我们会在三个工作日内完成初步核对。');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可直接分享');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    }else{
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    }else{
+      showToast('链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91人才网免费看",
+  "alternateName": "91人才网免费看求职参考",
+  "url": "https://www.example.com/",
+  "description": "91人才网免费看，免费查看招聘信息、薪资区间、岗位职责与职场资讯，帮助求职者在投递前完成判断。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91人才网免费看",
+    "description": "提供招聘信息免费查看与求职参考的品牌网站"
+  }
+}
+</script>
+</body>
+  </html>
